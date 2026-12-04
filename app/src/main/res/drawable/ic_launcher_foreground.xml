@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 1. CASH / BILL IN POCKET (EMERGING FROM LEFT) -->
+    <!-- Back bill shadow -->
+    <path
+        android:fillColor="#241206"
+        android:pathData="M35,28 C35,25 37,23 40,23 L55,23 C58,23 60,25 60,28 L60,52 L35,52 Z" />
+    <!-- Main Folded Leather Cash Bill -->
+    <path
+        android:fillColor="#683B1C"
+        android:strokeColor="#94582E"
+        android:strokeWidth="1.2"
+        android:pathData="M33,26 C33,23 35,21 38,21 L56,21 C59,21 61,23 61,26 L61,54 L33,54 Z" />
+    <!-- Secondary inner bill border -->
+    <path
+        android:fillColor="#522C14"
+        android:strokeColor="#7E4723"
+        android:strokeWidth="0.8"
+        android:pathData="M36,25 L58,25 L58,48 L36,48 Z" />
+
+    <!-- Embossed Dollar Symbol ($) on bill -->
+    <!-- Top vertical stem -->
+    <path
+        android:fillColor="#9E6238"
+        android:pathData="M46.2,28 L47.8,28 L47.8,30 L46.2,30 Z" />
+    <!-- S Curve Body -->
+    <path
+        android:fillColor="#9E6238"
+        android:pathData="M50,33 C50,31.5 48.8,30.3 47,30.3 C45.2,30.3 44,31.2 44,32.6 C44,35 49.8,34.5 49.8,37.8 C49.8,39.6 48.3,40.8 46.5,40.8 C44.5,40.8 43.3,39.5 43.2,38.2 L45,38 C45.1,38.8 45.8,39.5 46.6,39.5 C47.6,39.5 48.2,38.8 48.2,38 C48.2,36 42.4,36.2 42.4,32.8 C42.4,31.2 43.8,29.8 46,29.8 C48,29.8 49.6,31 49.8,32.6 Z" />
+    <!-- Bottom vertical stem -->
+    <path
+        android:fillColor="#9E6238"
+        android:pathData="M46.2,40.8 L47.8,40.8 L47.8,42.8 L46.2,42.8 Z" />
+
+    <!-- 2. UPWARD FINANCIAL GROWTH ARROW (EMERGING FROM POCKET TO TOP RIGHT) -->
+    <!-- Arrow shadow -->
+    <path
+        android:fillColor="#241206"
+        android:pathData="M49,49 L58,40 L63,45 L73,31 L70,30 L80,27 L78,37 L75,34 L64,48 L58,43 L50,52 Z" />
+    <!-- Arrow body and arrowhead in warm bronze/cognac leather -->
+    <path
+        android:fillColor="#8C5229"
+        android:strokeColor="#BA7948"
+        android:strokeWidth="1.2"
+        android:pathData="M48,47 L57,38 L62,43 L72,29 L69,28 L79,25 L77,35 L74,32 L63,46 L57,41 L49,50 Z" />
+    <!-- Arrow inner bevel highlight -->
+    <path
+        android:strokeColor="#DFA273"
+        android:strokeWidth="0.8"
+        android:fillColor="#00000000"
+        android:pathData="M50,47 L57,40 L62,45 L72,30" />
+
+    <!-- 3. MAIN LEATHER POCKET (FRONT LAYER) -->
+    <!-- Pocket shadow behind body -->
+    <path
+        android:fillColor="#1F0E04"
+        android:pathData="M27,47 C27,47 54,51 81,47 L81,66 C81,75 69,82 54,82 C39,82 27,75 27,66 Z" />
+
+    <!-- Pocket Body Container -->
+    <path
+        android:fillColor="#582E15"
+        android:strokeColor="#7D4421"
+        android:strokeWidth="1.5"
+        android:pathData="M28,48 C37,51 71,51 80,48 L80,65 C80,73.5 68.5,80.5 54,80.5 C39.5,80.5 28,73.5 28,65 Z" />
+
+    <!-- Pocket Lip / Hem Band (horizontal padded trim) -->
+    <path
+        android:fillColor="#6A381B"
+        android:strokeColor="#8C4E26"
+        android:strokeWidth="1"
+        android:pathData="M28,47 C37,50 71,50 80,47 L80,54 C71,57 37,57 28,54 Z" />
+
+    <!-- Pocket Top Rim Inner Shadow Line -->
+    <path
+        android:fillColor="#2D1508"
+        android:pathData="M28,46.5 C37,49 71,49 80,46.5 L80,48.5 C71,51 37,51 28,48.5 Z" />
+
+    <!-- Saddle Stitching along Pocket Edge -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#A87046"
+        android:strokeWidth="1.0"
+        android:pathData="M31,56 L31,64 C31,71 41,77.5 54,77.5 C67,77.5 77,71 77,64 L77,56" />
+
+    <!-- Pocket Lip Stitching along bottom edge of rim -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#A87046"
+        android:strokeWidth="0.8"
+        android:pathData="M30,53 C40,55.5 68,55.5 78,53" />
+
+    <!-- Subtle leather grain center highlight -->
+    <path
+        android:fillColor="#15FFFFFF"
+        android:pathData="M34,58 C44,60 64,60 74,58 C74,68 64,74 54,74 C44,74 34,68 34,58 Z" />
+
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "Pocket Expense Tracker",
+  "description": "Minimalistic pastel expense tracker with INR currency, custom categories, friend expense splitting, net balance tracking, daily and monthly history, and Excel/PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
