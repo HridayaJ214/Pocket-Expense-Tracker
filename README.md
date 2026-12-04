@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💸 Pocket Tracker
+# 💸 Pocket Expense Tracker
 ### Daily INR (₹) expense tracking & bill splitting—minus the clutter.
 
 <p>
@@ -26,8 +26,7 @@
 ## 📱 Inside the App
 
 | Home & Budget | Transactions | Split & Friends | Spending Analysis |
-| :---: | :---: | :---: | :---: |
-| *Drop Home screenshot here* | *Drop Expenses screenshot here* | *Drop Split screenshot here* | *Drop Analysis screenshot here* |
+
 
 ---
 
